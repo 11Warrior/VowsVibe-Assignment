@@ -1,0 +1,203 @@
+.hero {
+    width: 100%;
+    margin-top: 40px;
+}
+
+
+.hero-top {
+    width: 100%;
+    border-radius: 2px;
+    padding: 60px 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hero-top .hero-top-contents {
+    width: 90%;
+    /* height: 603px; */
+    background: #f5f5f7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 70px;
+    border-radius: 1.1vw;
+}
+
+
+.hero-text h1 {
+    font-size: 3.8vw;
+    font-weight: bolder;
+    color: #000;
+    margin-bottom: 20px;
+    line-height: 1.25;
+}
+
+.hero-text p {
+    font-size: 1.3vw;
+    color: #3a3a3a;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    width: 70%;
+}
+
+
+.hero-btn {
+    background: #1e63e9;
+    color: #fff;
+    padding: 25px 60px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 32px;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.hero-btn:hover {
+    background: #1350c7;
+}
+
+.hero-image img {
+    height: 60vh;
+    width: 20vw;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.hero-bottom {
+    width: 100%;
+    margin-top: 60px;
+
+}
+
+
+.bottom-title h1 {
+    text-align: center;
+    font-size: 4vw;
+    font-weight: 900;
+    color: #000;
+    line-height: 1.25;
+    margin-bottom: 50px;
+}
+
+.cards {
+    width: 100%;
+    max-width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+
+    /* flex-direction: row; */
+    white-space: wrap;
+    overflow: auto;
+    padding: 60px 70px;
+
+    gap: 25px;
+}
+
+/* Card Style */
+.card {
+    background: #edf7f8;
+    padding: 28px 22px;
+    border-radius: 16px;
+    flex-shrink: 0;
+    width: 16vw;
+    height: 300px;
+    gap: 16px;
+
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.06);
+}
+
+.avatar {
+    width: 61px;
+    height: 61px;
+    background: #e3eef6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+}
+
+.avatar img {
+    width: 65%;
+    height: 65%;
+}
+
+/* Card Title */
+.card-title {
+    font-size: 18px;
+    font-weight: 650;
+    color: #000;
+}
+
+/* Desc */
+.card-desc {
+    font-size: 13px;
+    color: #4d4d4d;
+    line-height: 1.5;
+    min-height: 68px;
+}
+
+/* Button */
+.card-btn {
+    background: linear-gradient(90deg, #1f76ff, #2b3de6);
+    color: white;
+    padding: 10px 25px;
+    width: 100%;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 22px;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: 0.25s;
+}
+
+.card-btn:hover {
+    opacity: 0.88;
+}
+
+/* Responsiveness */
+/* @media (max-width: 768px) {
+    .bottom-title h1 {
+        font-size: 30px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 1200px) {
+    .hero-top {
+        padding: 50px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-image img {
+        height: 350px;
+        margin: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-btn {
+        padding: 12px 35px;
+        font-size: 14px;
+    }
+} */

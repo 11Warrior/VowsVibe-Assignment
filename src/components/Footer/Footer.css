@@ -1,0 +1,187 @@
+.footer-real-wrapper {
+  width: 100%;
+  background: #f5f5f5;
+  font-family: sans-serif;
+  margin-top: 7vw;
+}
+
+.footer-grey-block {
+  background: #f3f3f3;
+  display: flex;
+  padding: 60px 7%;
+  justify-content: space-between;
+
+}
+
+.footer-info-col {
+  width: 28%;
+}
+
+.footer-info-col h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.footer-info-col p {
+  font-size: 15px;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.footer-info-col button {
+  border: 1px solid #1a70ff;
+  color: #1a70ff;
+  padding: 8px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  background: transparent;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.footer-info-col button:hover {
+  background: #1a70ff;
+  color: white;
+}
+
+
+.footer-blue-section {
+  background: #0e60c9;
+  color: white;
+  padding: 24px 7% 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blue-left h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 3px;
+}
+
+.blue-left p {
+  font-size: 14px;
+  opacity: .9;
+}
+
+.blue-right input {
+  padding: 9px 14px;
+  width: 260px;
+  border: 1px solid white;
+  outline: none;
+  color: white;
+  background-color: #145EAD;
+}
+.blue-right{
+  overflow: hidden;
+}
+
+.blue-right input::placeholder{
+  color: white;
+}
+
+.blue-right button {
+  padding: 9px 25px;
+  background: white;
+  color: black;
+  font-size: 1vw;
+  border: none;
+  font-weight: 600;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+
+.footer-details {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  border-left: 1px solid black;
+  padding: 35px 7% 50px;
+  gap: 65px;
+}
+
+.footer-product-block{
+    border-left: 1.2px solid black;
+    padding: 0px 20px;
+}
+
+.footer-address-block img {
+  height: 8vw;
+}
+
+.footer-address-block p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer-product-block h3 {
+  font-weight: 700;
+  font-size: 3vw;
+  margin-bottom: 22px;
+}
+
+.footer-product-cols {
+  display: flex;
+  gap: 35px;
+}
+
+.footer-product-cols ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-product-cols li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.fda-block {
+  text-align: center;
+  padding: 25px 0;
+}
+
+.fda-block p {
+  font-size: 13px;
+  margin: 3px 0;
+}
+
+.pay-icons {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.pay-icons img {
+  height: 18px;
+}
+
+
+
+.footer-legal {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 7% 22px;
+  text-align: center;
+}
+
+.footer-legal p {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.legal-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #3d3d3d;
+}
+
+.legal-links span {
+  cursor: pointer;
+}

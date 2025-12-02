@@ -1,0 +1,172 @@
+.initiatives-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.charity-banner {
+    background: url('/testbanner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 6vw;
+    margin-bottom: 6vw;
+    height: 50vh;
+    width: 100%;
+    background-color: #f4b400;
+
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.charity-banner h1,
+.charity-banner h2,
+.charity-banner p {
+    margin: 0;
+    padding: 0;
+}
+
+.charity-banner h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.charity-banner h1 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.charity-banner p {
+    font-size: 15px;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.charity-logos {
+    margin-top: 25px;
+    display: flex;
+    gap: 38px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.charity-logos img {
+    height: 48px;
+    object-fit: contain;
+}
+
+.testimonial-section {
+    padding:  20px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-title {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    width: 90%;
+    max-width: 1300px;
+}
+
+.testimonial-card {
+    background: #e8f6ff;
+    border-radius: 12px;
+    position: relative;
+    padding: 22px;
+    display: flex;
+    gap: 50px;
+}
+
+.testimonial-img img {
+    position: absolute;
+    top: -19px;
+    left: 0px;
+    width: 60px;
+    margin-bottom: 12px;
+}
+
+.testimonial-card h2 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.testimonial-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonial-footer>img{
+    width: 10vw;
+    height: auto;
+}
+
+.stars span {
+    color: #f4b400;
+    font-size: 17px;
+}
+
+.testimonial-desc {
+    margin: 14px 0;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.author {
+    position: absolute;
+    bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* .footer-area {
+    text-align: center;
+    padding: 60px 0 70px;
+    border-top: 1px solid #e9e9e9;
+} */
+
+
+
+.follow-btn {
+    padding: 8px 28px;
+    border: 2px solid #1a70ff;
+    background: white;
+    color: #1a70ff;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    margin-bottom: 28px;
+}
+
+.follow-btn:hover {
+    background: #1a70ff;
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-icons>svg{
+    width: 15%;
+}
